@@ -1,0 +1,13 @@
+# Obsidianの設定ファイル（必要に応じて調整してください）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# システムファイル
+.DS_Store
+Thumbs.db
+
+# 一時ファイル
+*.tmp
+*~
+
